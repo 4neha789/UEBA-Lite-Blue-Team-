@@ -1,4 +1,5 @@
 #UEBA Lite (Blue Team)– Account Compromise Detection
+
 UEBA Lite is a local, beginner-friendly SOC demonstration that learns historical login patterns for individual users and highlights authentication events that may indicate account compromise. It combines transparent behavior rules with a scikit-learn Isolation Forest and presents the results in a Streamlit dashboard. It is for detection and investigation only; it does not block accounts.
 
 Problem statement
