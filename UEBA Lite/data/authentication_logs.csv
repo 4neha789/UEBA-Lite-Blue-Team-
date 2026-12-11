@@ -1,0 +1,1225 @@
+timestamp,user_id,username,source_ip,location,device,login_status,failed_attempts,session_duration,is_suspicious,scenario
+2024-09-03T07:03:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,1481,False,normal
+2024-09-03T08:05:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,9737,False,normal
+2024-09-03T09:09:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,7969,False,normal
+2024-09-03T09:31:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,2088,False,normal
+2024-09-03T10:14:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,12210,False,normal
+2024-09-03T10:31:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,292,False,normal
+2024-09-03T11:47:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,7425,False,normal
+2024-09-03T11:50:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,3989,False,normal
+2024-09-03T11:59:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,11195,False,normal
+2024-09-03T12:01:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,1633,False,normal
+2024-09-03T12:09:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,976,False,normal
+2024-09-03T12:48:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,5721,False,normal
+2024-09-04T09:30:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,7901,False,normal
+2024-09-04T11:54:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,6415,False,normal
+2024-09-04T12:39:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,1368,False,normal
+2024-09-05T07:58:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,10391,False,normal
+2024-09-05T08:35:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,13448,False,normal
+2024-09-05T08:50:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,8781,False,normal
+2024-09-05T08:54:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,5139,False,normal
+2024-09-05T08:57:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,11297,False,normal
+2024-09-05T09:30:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,5151,False,normal
+2024-09-05T09:41:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,13516,False,normal
+2024-09-05T09:49:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,2122,False,normal
+2024-09-05T10:14:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,3215,False,normal
+2024-09-05T10:56:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,1931,False,normal
+2024-09-05T11:26:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,10177,False,normal
+2024-09-05T11:43:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,623,False,normal
+2024-09-05T12:25:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,13180,False,normal
+2024-09-05T13:37:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,6418,False,normal
+2024-09-06T07:09:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,4340,False,normal
+2024-09-06T08:35:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,1386,False,normal
+2024-09-06T09:03:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,8019,False,normal
+2024-09-06T09:33:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,11535,False,normal
+2024-09-06T10:42:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,5813,False,normal
+2024-09-06T10:44:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,7208,False,normal
+2024-09-06T10:44:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,8850,False,normal
+2024-09-06T11:32:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,10438,False,normal
+2024-09-06T11:34:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,6398,False,normal
+2024-09-06T12:24:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,8316,False,normal
+2024-09-06T12:56:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,1533,False,normal
+2024-09-06T13:53:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,8290,False,normal
+2024-09-06T14:04:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,6959,False,normal
+2024-09-07T07:19:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,5208,False,normal
+2024-09-07T08:33:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,11969,False,normal
+2024-09-07T09:37:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,11760,False,normal
+2024-09-07T10:21:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,4927,False,normal
+2024-09-07T10:27:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,3468,False,normal
+2024-09-07T10:33:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,13442,False,normal
+2024-09-07T10:39:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,2519,False,normal
+2024-09-07T10:54:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,2166,False,normal
+2024-09-07T11:13:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,6030,False,normal
+2024-09-07T11:59:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,13385,False,normal
+2024-09-08T07:51:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,11222,False,normal
+2024-09-08T08:09:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,12101,False,normal
+2024-09-08T08:21:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,383,False,normal
+2024-09-08T08:27:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,8928,False,normal
+2024-09-08T09:55:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,12166,False,normal
+2024-09-08T10:45:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,5679,False,normal
+2024-09-08T10:49:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,12320,False,normal
+2024-09-08T10:55:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,7576,False,normal
+2024-09-08T12:03:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,12310,False,normal
+2024-09-08T12:36:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,3835,False,normal
+2024-09-08T12:45:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,760,False,normal
+2024-09-08T12:58:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,12925,False,normal
+2024-09-09T07:51:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,5007,False,normal
+2024-09-09T08:10:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,8561,False,normal
+2024-09-09T08:44:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,6199,False,normal
+2024-09-09T09:41:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,4433,False,normal
+2024-09-09T10:29:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,5033,False,normal
+2024-09-09T10:40:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,2258,False,normal
+2024-09-09T10:55:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,10178,False,normal
+2024-09-09T10:55:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,4900,False,normal
+2024-09-09T11:08:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,9427,False,normal
+2024-09-09T11:20:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,1968,False,normal
+2024-09-09T13:00:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,10685,False,normal
+2024-09-09T13:11:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,781,False,normal
+2024-09-09T13:15:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,6249,False,normal
+2024-09-10T08:16:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,6419,False,normal
+2024-09-10T08:26:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,8747,False,normal
+2024-09-10T08:27:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,2295,False,normal
+2024-09-10T09:27:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,4583,False,normal
+2024-09-10T09:41:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,3733,False,normal
+2024-09-10T10:00:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,12893,False,normal
+2024-09-10T10:11:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,13149,False,normal
+2024-09-10T10:18:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,10790,False,normal
+2024-09-10T10:35:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,3615,False,normal
+2024-09-10T10:49:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,10945,False,normal
+2024-09-10T10:58:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,2824,False,normal
+2024-09-10T11:14:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,7958,False,normal
+2024-09-10T13:30:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,9586,False,normal
+2024-09-11T07:28:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,3376,False,normal
+2024-09-11T08:58:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,9551,False,normal
+2024-09-11T08:59:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,2012,False,normal
+2024-09-11T10:00:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,6673,False,normal
+2024-09-11T10:02:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,8618,False,normal
+2024-09-11T10:54:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,2161,False,normal
+2024-09-11T11:28:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,10801,False,normal
+2024-09-11T11:45:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,1333,False,normal
+2024-09-11T12:10:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,11041,False,normal
+2024-09-11T12:43:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,4079,False,normal
+2024-09-12T08:08:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,6345,False,normal
+2024-09-12T09:20:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,3060,False,normal
+2024-09-12T09:52:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,12539,False,normal
+2024-09-12T09:58:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,7379,False,normal
+2024-09-12T10:22:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,9263,False,normal
+2024-09-13T07:11:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,9094,False,normal
+2024-09-13T07:55:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,failed,1,0,False,normal
+2024-09-13T09:24:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,2724,False,normal
+2024-09-13T09:47:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,failed,1,0,False,normal
+2024-09-13T10:00:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,11104,False,normal
+2024-09-13T10:09:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,5676,False,normal
+2024-09-13T10:39:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,1347,False,normal
+2024-09-13T10:43:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,2881,False,normal
+2024-09-13T11:11:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,1589,False,normal
+2024-09-13T11:43:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,4665,False,normal
+2024-09-13T12:47:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,4300,False,normal
+2024-09-14T07:47:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,failed,1,0,False,normal
+2024-09-14T08:16:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,12586,False,normal
+2024-09-14T08:31:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,11361,False,normal
+2024-09-14T08:35:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,13330,False,normal
+2024-09-14T08:38:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,3213,False,normal
+2024-09-14T09:07:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,4553,False,normal
+2024-09-14T09:50:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,7864,False,normal
+2024-09-14T10:13:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,2202,False,normal
+2024-09-14T12:32:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,1858,False,normal
+2024-09-14T13:48:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,5762,False,normal
+2024-09-15T07:41:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,1102,False,normal
+2024-09-15T08:16:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,5976,False,normal
+2024-09-15T08:17:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,9197,False,normal
+2024-09-15T08:49:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,3442,False,normal
+2024-09-15T09:54:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,11516,False,normal
+2024-09-15T10:08:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,13917,False,normal
+2024-09-15T10:22:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,6293,False,normal
+2024-09-15T10:31:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,9424,False,normal
+2024-09-15T10:52:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,10676,False,normal
+2024-09-15T10:59:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,4174,False,normal
+2024-09-15T11:03:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,3862,False,normal
+2024-09-15T11:09:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,13976,False,normal
+2024-09-15T11:10:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,5681,False,normal
+2024-09-15T11:57:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,6055,False,normal
+2024-09-15T11:59:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,12217,False,normal
+2024-09-15T12:14:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,1082,False,normal
+2024-09-15T13:12:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,4073,False,normal
+2024-09-15T13:55:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,11936,False,normal
+2024-09-16T07:55:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,8804,False,normal
+2024-09-16T08:24:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,7469,False,normal
+2024-09-16T09:57:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,7702,False,normal
+2024-09-16T10:08:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,7789,False,normal
+2024-09-16T10:14:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,4734,False,normal
+2024-09-16T10:32:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,9327,False,normal
+2024-09-16T10:43:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,10465,False,normal
+2024-09-16T11:07:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,9514,False,normal
+2024-09-16T12:05:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,2623,False,normal
+2024-09-16T13:09:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,10815,False,normal
+2024-09-17T08:30:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,8418,False,normal
+2024-09-17T09:51:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,11826,False,normal
+2024-09-17T09:52:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,1103,False,normal
+2024-09-17T10:17:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,1387,False,normal
+2024-09-17T10:32:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,9396,False,normal
+2024-09-17T10:44:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,failed,1,0,False,normal
+2024-09-17T10:48:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,10948,False,normal
+2024-09-17T11:06:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,5934,False,normal
+2024-09-17T11:10:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,5271,False,normal
+2024-09-17T11:14:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,12855,False,normal
+2024-09-17T11:41:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,6214,False,normal
+2024-09-17T12:24:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,13410,False,normal
+2024-09-17T12:25:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,2770,False,normal
+2024-09-17T14:54:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,10272,False,normal
+2024-09-18T08:02:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,6732,False,normal
+2024-09-18T08:07:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,7003,False,normal
+2024-09-18T09:21:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,3004,False,normal
+2024-09-18T09:30:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,4397,False,normal
+2024-09-18T09:34:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,13421,False,normal
+2024-09-18T10:10:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,3518,False,normal
+2024-09-18T10:56:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,3328,False,normal
+2024-09-18T10:57:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,8597,False,normal
+2024-09-18T11:03:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,12705,False,normal
+2024-09-18T11:16:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,6230,False,normal
+2024-09-18T11:40:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,11584,False,normal
+2024-09-18T11:46:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,5690,False,normal
+2024-09-18T12:39:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,5730,False,normal
+2024-09-19T08:49:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,2174,False,normal
+2024-09-19T09:56:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,5593,False,normal
+2024-09-19T10:57:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,9282,False,normal
+2024-09-19T11:20:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,1245,False,normal
+2024-09-19T11:57:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,7572,False,normal
+2024-09-19T12:39:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,10733,False,normal
+2024-09-20T07:42:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,1388,False,normal
+2024-09-20T08:02:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,13240,False,normal
+2024-09-20T08:41:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,4212,False,normal
+2024-09-20T08:56:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,9068,False,normal
+2024-09-20T09:06:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,failed,1,0,False,normal
+2024-09-20T09:36:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,5331,False,normal
+2024-09-20T09:42:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,973,False,normal
+2024-09-20T10:32:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,874,False,normal
+2024-09-20T11:28:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,4599,False,normal
+2024-09-20T11:29:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,11644,False,normal
+2024-09-21T07:07:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,4187,False,normal
+2024-09-21T08:30:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,264,False,normal
+2024-09-21T09:07:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,12438,False,normal
+2024-09-21T09:28:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,3909,False,normal
+2024-09-21T09:33:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,9061,False,normal
+2024-09-21T10:27:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,12176,False,normal
+2024-09-21T11:00:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,13172,False,normal
+2024-09-21T11:01:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,4168,False,normal
+2024-09-21T11:31:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,2660,False,normal
+2024-09-21T11:37:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,6990,False,normal
+2024-09-21T11:40:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,8955,False,normal
+2024-09-21T12:19:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,6605,False,normal
+2024-09-21T13:35:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,8780,False,normal
+2024-09-21T13:38:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,3132,False,normal
+2024-09-22T07:21:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,10611,False,normal
+2024-09-22T08:29:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,5669,False,normal
+2024-09-22T08:59:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,11929,False,normal
+2024-09-22T09:02:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,10023,False,normal
+2024-09-22T09:07:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,6916,False,normal
+2024-09-22T09:10:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,6290,False,normal
+2024-09-22T09:38:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,3650,False,normal
+2024-09-22T10:55:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,8190,False,normal
+2024-09-22T11:15:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,6902,False,normal
+2024-09-22T11:18:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,329,False,normal
+2024-09-22T11:40:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,12156,False,normal
+2024-09-22T12:50:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,11366,False,normal
+2024-09-22T12:57:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,13819,False,normal
+2024-09-23T08:16:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,13961,False,normal
+2024-09-23T08:31:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,13962,False,normal
+2024-09-23T08:31:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,8335,False,normal
+2024-09-23T08:48:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,failed,1,0,False,normal
+2024-09-23T09:11:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,9797,False,normal
+2024-09-23T09:11:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,13151,False,normal
+2024-09-23T09:51:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,10393,False,normal
+2024-09-23T10:02:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,7307,False,normal
+2024-09-23T10:48:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,13161,False,normal
+2024-09-23T10:54:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,2262,False,normal
+2024-09-23T12:50:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,12352,False,normal
+2024-09-24T07:47:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,6772,False,normal
+2024-09-24T07:52:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,8321,False,normal
+2024-09-24T08:20:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,11640,False,normal
+2024-09-24T09:30:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,3327,False,normal
+2024-09-24T09:59:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,10710,False,normal
+2024-09-24T11:57:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,12809,False,normal
+2024-09-24T12:11:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,2659,False,normal
+2024-09-24T12:19:00+00:00,u007,morgan.ali,203.0.113.31,"Dubai, AE",Windows laptop,success,0,10373,False,normal
+2024-09-24T12:51:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,10929,False,normal
+2024-09-24T12:57:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,6610,False,normal
+2024-09-24T13:06:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,7539,False,normal
+2024-09-25T07:00:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,4374,False,normal
+2024-09-25T08:18:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,13997,False,normal
+2024-09-25T08:38:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,6393,False,normal
+2024-09-25T09:23:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,4255,False,normal
+2024-09-25T09:53:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,9337,False,normal
+2024-09-25T10:47:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,982,False,normal
+2024-09-25T11:08:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,10185,False,normal
+2024-09-25T11:13:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,4248,False,normal
+2024-09-25T12:03:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,5873,False,normal
+2024-09-25T13:15:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,5662,False,normal
+2024-09-25T13:46:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,6331,False,normal
+2024-09-25T14:22:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,4961,False,normal
+2024-09-26T07:15:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,failed,1,0,False,normal
+2024-09-26T08:18:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,407,False,normal
+2024-09-26T08:53:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,5111,False,normal
+2024-09-26T09:51:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,8401,False,normal
+2024-09-26T10:06:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,14386,False,normal
+2024-09-26T10:08:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,10922,False,normal
+2024-09-26T10:08:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,10647,False,normal
+2024-09-26T10:27:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,13490,False,normal
+2024-09-26T10:40:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,9756,False,normal
+2024-09-26T10:54:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,3016,False,normal
+2024-09-26T10:55:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,failed,1,0,False,normal
+2024-09-26T11:05:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,6556,False,normal
+2024-09-26T11:31:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,12581,False,normal
+2024-09-26T12:53:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,1545,False,normal
+2024-09-27T07:55:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,9245,False,normal
+2024-09-27T09:48:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,4069,False,normal
+2024-09-27T10:08:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,5034,False,normal
+2024-09-27T10:31:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,12042,False,normal
+2024-09-27T10:35:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,1036,False,normal
+2024-09-27T11:18:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,4656,False,normal
+2024-09-27T12:19:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,12500,False,normal
+2024-09-27T12:31:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,3628,False,normal
+2024-09-27T13:26:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,6641,False,normal
+2024-09-28T08:44:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,8594,False,normal
+2024-09-28T09:13:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,9483,False,normal
+2024-09-28T09:34:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,10144,False,normal
+2024-09-28T09:39:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,8902,False,normal
+2024-09-28T09:45:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,360,False,normal
+2024-09-28T10:06:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,435,False,normal
+2024-09-28T10:17:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,3873,False,normal
+2024-09-28T10:35:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,1509,False,normal
+2024-09-28T11:17:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,5135,False,normal
+2024-09-28T11:30:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,14074,False,normal
+2024-09-28T12:27:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,11921,False,normal
+2024-09-28T12:52:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,13299,False,normal
+2024-09-29T07:35:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,12447,False,normal
+2024-09-29T08:30:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,293,False,normal
+2024-09-29T09:05:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,1531,False,normal
+2024-09-29T09:22:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,4796,False,normal
+2024-09-29T09:40:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,12010,False,normal
+2024-09-29T09:40:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,6572,False,normal
+2024-09-29T09:43:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,2659,False,normal
+2024-09-29T09:59:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,8941,False,normal
+2024-09-29T10:22:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,3263,False,normal
+2024-09-29T10:23:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,6892,False,normal
+2024-09-29T10:39:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,12781,False,normal
+2024-09-29T11:28:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,6910,False,normal
+2024-09-29T12:03:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,4486,False,normal
+2024-09-29T12:06:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,10113,False,normal
+2024-09-29T12:32:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,4035,False,normal
+2024-09-29T14:18:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,2490,False,normal
+2024-09-30T07:07:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,7464,False,normal
+2024-09-30T08:00:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,13781,False,normal
+2024-09-30T08:07:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,2308,False,normal
+2024-09-30T08:43:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,13631,False,normal
+2024-09-30T09:40:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,180,False,normal
+2024-09-30T10:19:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,7681,False,normal
+2024-09-30T11:06:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,1502,False,normal
+2024-09-30T11:15:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,10366,False,normal
+2024-09-30T11:21:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,6795,False,normal
+2024-09-30T11:38:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,3801,False,normal
+2024-09-30T12:09:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,failed,1,0,False,normal
+2024-09-30T13:16:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,3898,False,normal
+2024-10-01T07:05:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,12701,False,normal
+2024-10-01T07:20:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,9322,False,normal
+2024-10-01T08:14:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,11780,False,normal
+2024-10-01T08:26:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,12330,False,normal
+2024-10-01T08:29:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,12902,False,normal
+2024-10-01T09:20:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,6478,False,normal
+2024-10-01T09:40:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,1836,False,normal
+2024-10-01T09:49:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,1967,False,normal
+2024-10-01T09:51:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,10539,False,normal
+2024-10-01T11:00:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,5602,False,normal
+2024-10-01T11:03:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,7439,False,normal
+2024-10-01T11:18:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,7824,False,normal
+2024-10-01T12:41:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,360,False,normal
+2024-10-02T07:49:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,1994,False,normal
+2024-10-02T08:36:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,5777,False,normal
+2024-10-02T09:34:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,8242,False,normal
+2024-10-02T09:36:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,6121,False,normal
+2024-10-02T11:20:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,294,False,normal
+2024-10-02T11:35:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,8918,False,normal
+2024-10-02T11:38:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,13878,False,normal
+2024-10-02T11:49:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,8650,False,normal
+2024-10-02T12:39:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,7366,False,normal
+2024-10-03T09:16:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,2477,False,normal
+2024-10-03T09:19:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,2386,False,normal
+2024-10-03T09:34:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,4773,False,normal
+2024-10-03T09:50:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,8062,False,normal
+2024-10-03T10:15:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,10643,False,normal
+2024-10-03T10:48:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,2090,False,normal
+2024-10-03T11:14:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,5602,False,normal
+2024-10-03T11:56:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,4423,False,normal
+2024-10-03T11:58:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,5352,False,normal
+2024-10-03T12:02:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,3550,False,normal
+2024-10-03T12:51:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,5517,False,normal
+2024-10-03T13:36:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,5041,False,normal
+2024-10-03T14:23:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,12677,False,normal
+2024-10-04T08:05:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,6628,False,normal
+2024-10-04T08:25:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,13583,False,normal
+2024-10-04T08:29:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,12413,False,normal
+2024-10-04T09:01:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,5356,False,normal
+2024-10-04T09:03:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,4329,False,normal
+2024-10-04T09:06:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,5158,False,normal
+2024-10-04T09:42:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,14140,False,normal
+2024-10-04T09:48:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,10052,False,normal
+2024-10-04T10:43:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,7833,False,normal
+2024-10-04T10:53:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,1717,False,normal
+2024-10-04T11:22:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,11357,False,normal
+2024-10-04T12:08:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,9755,False,normal
+2024-10-04T12:27:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,2973,False,normal
+2024-10-05T07:51:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,8071,False,normal
+2024-10-05T08:39:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,11096,False,normal
+2024-10-05T09:07:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,9196,False,normal
+2024-10-05T09:31:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,12924,False,normal
+2024-10-05T10:40:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,8621,False,normal
+2024-10-05T10:44:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,9707,False,normal
+2024-10-05T11:18:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,462,False,normal
+2024-10-05T11:43:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,10396,False,normal
+2024-10-05T11:51:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,9241,False,normal
+2024-10-05T12:35:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,13304,False,normal
+2024-10-05T12:47:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,14114,False,normal
+2024-10-06T07:24:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,failed,1,0,False,normal
+2024-10-06T08:03:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,1573,False,normal
+2024-10-06T08:07:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,5552,False,normal
+2024-10-06T08:11:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,failed,1,0,False,normal
+2024-10-06T09:01:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,10487,False,normal
+2024-10-06T09:30:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,13486,False,normal
+2024-10-06T10:14:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,7210,False,normal
+2024-10-06T10:15:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,5096,False,normal
+2024-10-06T10:26:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,827,False,normal
+2024-10-06T10:31:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,11854,False,normal
+2024-10-06T10:47:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,11582,False,normal
+2024-10-06T11:19:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,348,False,normal
+2024-10-06T11:31:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,10980,False,normal
+2024-10-06T11:43:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,12437,False,normal
+2024-10-06T12:10:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,7207,False,normal
+2024-10-07T08:20:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,12662,False,normal
+2024-10-07T08:49:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,13850,False,normal
+2024-10-07T09:14:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,2339,False,normal
+2024-10-07T09:18:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,1817,False,normal
+2024-10-07T09:53:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,12770,False,normal
+2024-10-07T10:10:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,5385,False,normal
+2024-10-07T10:13:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,3252,False,normal
+2024-10-07T11:26:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,14186,False,normal
+2024-10-07T11:35:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,4044,False,normal
+2024-10-07T11:54:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,13484,False,normal
+2024-10-07T12:15:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,1956,False,normal
+2024-10-07T13:02:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,736,False,normal
+2024-10-08T09:02:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,10505,False,normal
+2024-10-08T09:13:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,11315,False,normal
+2024-10-08T09:18:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,1622,False,normal
+2024-10-08T09:35:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,failed,1,0,False,normal
+2024-10-08T10:28:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,5965,False,normal
+2024-10-08T11:03:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,7538,False,normal
+2024-10-08T11:41:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,5658,False,normal
+2024-10-08T11:41:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,10277,False,normal
+2024-10-08T11:44:00+00:00,u007,morgan.ali,203.0.113.31,"Dubai, AE",Windows laptop,success,0,3126,False,normal
+2024-10-08T12:07:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,7058,False,normal
+2024-10-09T07:25:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,11251,False,normal
+2024-10-09T08:10:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,4047,False,normal
+2024-10-09T08:20:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,11137,False,normal
+2024-10-09T08:36:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,3496,False,normal
+2024-10-09T08:43:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,9544,False,normal
+2024-10-09T09:04:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,failed,1,0,False,normal
+2024-10-09T09:11:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,12488,False,normal
+2024-10-09T10:16:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,6386,False,normal
+2024-10-09T10:32:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,7338,False,normal
+2024-10-09T10:41:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,8195,False,normal
+2024-10-09T10:51:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,11804,False,normal
+2024-10-09T12:12:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,7928,False,normal
+2024-10-10T08:01:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,8150,False,normal
+2024-10-10T08:22:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,3330,False,normal
+2024-10-10T08:46:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,2413,False,normal
+2024-10-10T08:53:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,12894,False,normal
+2024-10-10T09:32:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,9139,False,normal
+2024-10-10T09:50:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,6970,False,normal
+2024-10-10T10:23:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,3785,False,normal
+2024-10-10T10:35:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,9926,False,normal
+2024-10-10T11:41:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,1230,False,normal
+2024-10-10T11:41:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,13662,False,normal
+2024-10-10T12:11:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,12409,False,normal
+2024-10-10T13:30:00+00:00,u007,morgan.ali,203.0.113.31,"Dubai, AE",Windows laptop,success,0,3795,False,normal
+2024-10-10T13:55:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,14037,False,normal
+2024-10-11T07:17:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,1181,False,normal
+2024-10-11T08:09:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,5865,False,normal
+2024-10-11T09:19:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,2814,False,normal
+2024-10-11T09:45:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,10877,False,normal
+2024-10-11T09:49:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,12192,False,normal
+2024-10-11T10:36:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,11966,False,normal
+2024-10-11T11:07:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,6124,False,normal
+2024-10-11T11:38:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,13510,False,normal
+2024-10-11T11:53:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,3983,False,normal
+2024-10-11T12:49:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,4017,False,normal
+2024-10-11T12:52:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,8189,False,normal
+2024-10-11T13:06:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,5021,False,normal
+2024-10-12T07:28:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,6958,False,normal
+2024-10-12T08:01:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,10475,False,normal
+2024-10-12T08:03:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,11464,False,normal
+2024-10-12T08:10:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,12200,False,normal
+2024-10-12T08:58:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,failed,1,0,False,normal
+2024-10-12T09:00:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,3698,False,normal
+2024-10-12T09:24:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,13971,False,normal
+2024-10-12T09:28:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,4420,False,normal
+2024-10-12T09:58:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,14295,False,normal
+2024-10-12T10:25:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,10858,False,normal
+2024-10-12T10:43:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,14382,False,normal
+2024-10-12T10:55:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,2546,False,normal
+2024-10-12T11:25:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,11298,False,normal
+2024-10-12T11:43:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,2614,False,normal
+2024-10-12T12:19:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,failed,1,0,False,normal
+2024-10-12T13:02:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,1889,False,normal
+2024-10-13T09:43:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,7139,False,normal
+2024-10-13T09:57:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,5566,False,normal
+2024-10-13T10:23:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,1739,False,normal
+2024-10-13T10:24:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,10698,False,normal
+2024-10-13T11:38:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,14209,False,normal
+2024-10-13T11:41:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,3986,False,normal
+2024-10-14T09:48:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,11532,False,normal
+2024-10-14T10:41:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,3085,False,normal
+2024-10-14T11:08:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,8718,False,normal
+2024-10-14T12:51:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,1128,False,normal
+2024-10-15T08:50:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,9857,False,normal
+2024-10-15T08:55:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,11869,False,normal
+2024-10-15T09:09:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,13889,False,normal
+2024-10-15T09:30:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,4453,False,normal
+2024-10-15T09:55:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,12647,False,normal
+2024-10-15T09:56:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,6350,False,normal
+2024-10-15T10:25:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,1835,False,normal
+2024-10-15T10:35:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,3118,False,normal
+2024-10-15T10:56:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,3473,False,normal
+2024-10-15T10:58:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,7719,False,normal
+2024-10-15T11:10:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,6744,False,normal
+2024-10-15T14:32:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,985,False,normal
+2024-10-16T07:11:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,6562,False,normal
+2024-10-16T08:00:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,7362,False,normal
+2024-10-16T08:18:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,5286,False,normal
+2024-10-16T08:23:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,2445,False,normal
+2024-10-16T08:42:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,14285,False,normal
+2024-10-16T08:52:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,12612,False,normal
+2024-10-16T09:55:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,6508,False,normal
+2024-10-16T10:29:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,9988,False,normal
+2024-10-16T10:32:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,10950,False,normal
+2024-10-16T10:42:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,2248,False,normal
+2024-10-16T11:23:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,3814,False,normal
+2024-10-16T11:35:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,3753,False,normal
+2024-10-16T12:35:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,7573,False,normal
+2024-10-16T13:02:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,8807,False,normal
+2024-10-17T08:43:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,1126,False,normal
+2024-10-17T09:31:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,2782,False,normal
+2024-10-17T10:46:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,1702,False,normal
+2024-10-17T10:55:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,14358,False,normal
+2024-10-17T11:12:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,4612,False,normal
+2024-10-17T11:23:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,7527,False,normal
+2024-10-17T11:25:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,9913,False,normal
+2024-10-17T11:59:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,7528,False,normal
+2024-10-18T09:02:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,9473,False,normal
+2024-10-18T09:14:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,failed,1,0,False,normal
+2024-10-18T09:33:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,3344,False,normal
+2024-10-18T09:55:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,185,False,normal
+2024-10-18T10:04:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,3100,False,normal
+2024-10-18T10:41:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,failed,1,0,False,normal
+2024-10-18T11:22:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,1575,False,normal
+2024-10-18T11:48:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,7694,False,normal
+2024-10-18T12:00:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,2231,False,normal
+2024-10-18T13:36:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,1155,False,normal
+2024-10-19T09:02:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,2232,False,normal
+2024-10-19T09:05:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,5760,False,normal
+2024-10-19T09:19:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,8357,False,normal
+2024-10-19T09:52:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,1896,False,normal
+2024-10-19T10:14:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,14338,False,normal
+2024-10-19T11:36:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,1503,False,normal
+2024-10-19T11:47:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,13362,False,normal
+2024-10-19T11:52:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,6459,False,normal
+2024-10-19T11:53:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,3513,False,normal
+2024-10-19T13:04:00+00:00,u007,morgan.ali,203.0.113.31,"Dubai, AE",Windows laptop,success,0,14200,False,normal
+2024-10-19T13:37:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,1334,False,normal
+2024-10-19T14:29:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,13524,False,normal
+2024-10-20T07:56:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,6191,False,normal
+2024-10-20T08:16:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,failed,1,0,False,normal
+2024-10-20T08:27:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,4742,False,normal
+2024-10-20T08:33:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,11925,False,normal
+2024-10-20T08:51:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,1325,False,normal
+2024-10-20T08:56:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,4060,False,normal
+2024-10-20T09:37:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,13855,False,normal
+2024-10-20T10:25:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,3747,False,normal
+2024-10-20T10:40:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,10879,False,normal
+2024-10-20T11:13:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,4647,False,normal
+2024-10-20T11:31:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,13008,False,normal
+2024-10-20T13:41:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,7642,False,normal
+2024-10-21T08:45:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,9960,False,normal
+2024-10-21T09:12:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,5546,False,normal
+2024-10-21T09:26:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,7565,False,normal
+2024-10-21T09:31:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,3714,False,normal
+2024-10-21T10:30:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,7021,False,normal
+2024-10-21T10:37:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,14126,False,normal
+2024-10-21T11:11:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,10169,False,normal
+2024-10-21T11:16:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,5702,False,normal
+2024-10-21T11:21:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,6720,False,normal
+2024-10-21T11:39:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,1114,False,normal
+2024-10-22T08:27:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,11871,False,normal
+2024-10-22T08:46:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,3837,False,normal
+2024-10-22T09:10:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,11440,False,normal
+2024-10-22T10:02:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,14307,False,normal
+2024-10-22T10:10:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,4169,False,normal
+2024-10-22T10:43:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,12991,False,normal
+2024-10-22T10:48:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,10944,False,normal
+2024-10-22T12:37:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,13440,False,normal
+2024-10-22T12:41:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,12470,False,normal
+2024-10-22T14:41:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,6665,False,normal
+2024-10-23T09:14:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,5459,False,normal
+2024-10-23T09:42:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,8159,False,normal
+2024-10-23T10:33:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,13968,False,normal
+2024-10-23T11:42:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,10247,False,normal
+2024-10-23T12:10:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,7129,False,normal
+2024-10-23T12:42:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,6831,False,normal
+2024-10-23T12:56:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,11126,False,normal
+2024-10-24T08:08:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,6143,False,normal
+2024-10-24T08:23:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,5280,False,normal
+2024-10-24T08:24:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,3295,False,normal
+2024-10-24T10:39:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,10542,False,normal
+2024-10-24T10:55:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,622,False,normal
+2024-10-24T10:59:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,1406,False,normal
+2024-10-24T11:15:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,2184,False,normal
+2024-10-24T11:32:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,4922,False,normal
+2024-10-24T11:49:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,4304,False,normal
+2024-10-24T11:57:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,1775,False,normal
+2024-10-24T12:17:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,497,False,normal
+2024-10-24T13:20:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,8761,False,normal
+2024-10-25T08:12:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,7855,False,normal
+2024-10-25T09:06:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,7828,False,normal
+2024-10-25T09:57:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,3009,False,normal
+2024-10-25T10:09:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,12320,False,normal
+2024-10-25T10:57:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,9185,False,normal
+2024-10-25T11:04:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,11675,False,normal
+2024-10-25T11:13:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,1287,False,normal
+2024-10-25T11:38:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,2229,False,normal
+2024-10-25T12:20:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,10345,False,normal
+2024-10-25T13:23:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,5710,False,normal
+2024-10-26T08:10:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,3842,False,normal
+2024-10-26T09:16:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,5784,False,normal
+2024-10-26T09:39:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,13408,False,normal
+2024-10-26T09:47:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,failed,1,0,False,normal
+2024-10-26T09:58:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,11453,False,normal
+2024-10-26T10:01:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,9806,False,normal
+2024-10-26T10:23:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,3925,False,normal
+2024-10-26T11:09:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,13073,False,normal
+2024-10-26T11:21:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,9508,False,normal
+2024-10-26T11:21:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,8949,False,normal
+2024-10-26T11:31:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,11533,False,normal
+2024-10-26T12:22:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,5585,False,normal
+2024-10-26T12:32:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,2806,False,normal
+2024-10-26T12:47:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,9951,False,normal
+2024-10-26T12:52:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,3358,False,normal
+2024-10-26T12:55:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,965,False,normal
+2024-10-27T08:09:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,11477,False,normal
+2024-10-27T10:18:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,1165,False,normal
+2024-10-27T11:14:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,3690,False,normal
+2024-10-27T11:15:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,failed,1,0,False,normal
+2024-10-27T11:19:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,3613,False,normal
+2024-10-27T11:45:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,4904,False,normal
+2024-10-27T12:28:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,969,False,normal
+2024-10-28T07:29:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,2852,False,normal
+2024-10-28T08:02:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,11297,False,normal
+2024-10-28T08:32:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,1623,False,normal
+2024-10-28T09:02:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,failed,1,0,False,normal
+2024-10-28T09:51:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,5050,False,normal
+2024-10-28T10:40:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,8587,False,normal
+2024-10-28T10:50:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,11000,False,normal
+2024-10-28T11:59:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,12286,False,normal
+2024-10-28T12:28:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,1074,False,normal
+2024-10-28T12:39:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,7904,False,normal
+2024-10-28T13:08:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,4522,False,normal
+2024-10-28T13:46:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,3082,False,normal
+2024-10-29T08:06:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,11597,False,normal
+2024-10-29T08:13:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,failed,1,0,False,normal
+2024-10-29T08:53:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,9295,False,normal
+2024-10-29T09:06:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,12143,False,normal
+2024-10-29T09:06:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,4329,False,normal
+2024-10-29T09:49:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,8793,False,normal
+2024-10-29T10:10:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,1270,False,normal
+2024-10-29T11:16:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,5210,False,normal
+2024-10-29T11:19:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,10368,False,normal
+2024-10-29T11:24:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,8004,False,normal
+2024-10-29T11:31:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,10651,False,normal
+2024-10-29T11:35:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,1321,False,normal
+2024-10-29T12:28:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,10423,False,normal
+2024-10-30T07:00:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,6628,False,normal
+2024-10-30T07:58:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,4761,False,normal
+2024-10-30T08:02:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,13693,False,normal
+2024-10-30T08:14:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,3716,False,normal
+2024-10-30T08:35:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,12126,False,normal
+2024-10-30T08:38:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,4192,False,normal
+2024-10-30T08:39:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,10157,False,normal
+2024-10-30T09:26:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,failed,1,0,False,normal
+2024-10-30T09:32:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,13879,False,normal
+2024-10-30T10:15:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,9389,False,normal
+2024-10-30T10:28:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,failed,1,0,False,normal
+2024-10-30T10:42:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,8672,False,normal
+2024-10-30T10:58:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,5636,False,normal
+2024-10-30T11:04:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,6181,False,normal
+2024-10-30T11:13:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,177,False,normal
+2024-10-30T11:23:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,3281,False,normal
+2024-10-30T11:29:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,5556,False,normal
+2024-10-30T11:45:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,5373,False,normal
+2024-10-30T12:11:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,5096,False,normal
+2024-10-30T14:34:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,11926,False,normal
+2024-10-31T09:25:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,13825,False,normal
+2024-10-31T10:14:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,10536,False,normal
+2024-10-31T10:14:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,2229,False,normal
+2024-10-31T10:31:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,6357,False,normal
+2024-10-31T10:52:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,740,False,normal
+2024-10-31T11:57:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,12398,False,normal
+2024-10-31T12:26:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,6392,False,normal
+2024-11-01T07:04:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,1643,False,normal
+2024-11-01T07:33:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,13526,False,normal
+2024-11-01T09:01:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,9101,False,normal
+2024-11-01T09:17:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,7235,False,normal
+2024-11-01T09:35:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,2177,False,normal
+2024-11-01T09:40:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,failed,1,0,False,normal
+2024-11-01T10:14:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,12187,False,normal
+2024-11-01T10:19:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,11127,False,normal
+2024-11-01T10:48:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,14177,False,normal
+2024-11-01T10:51:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,11825,False,normal
+2024-11-01T11:11:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,9743,False,normal
+2024-11-01T12:31:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,8974,False,normal
+2024-11-02T07:28:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,765,False,normal
+2024-11-02T09:05:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,13318,False,normal
+2024-11-02T09:16:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,failed,1,0,False,normal
+2024-11-02T09:38:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,13442,False,normal
+2024-11-02T10:09:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,12062,False,normal
+2024-11-02T10:20:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,6098,False,normal
+2024-11-02T10:22:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,2589,False,normal
+2024-11-02T10:26:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,832,False,normal
+2024-11-02T10:55:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,1946,False,normal
+2024-11-02T10:57:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,8092,False,normal
+2024-11-02T11:44:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,651,False,normal
+2024-11-02T13:11:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,13837,False,normal
+2024-11-02T13:13:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,4374,False,normal
+2024-11-03T08:04:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,3560,False,normal
+2024-11-03T08:23:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,10252,False,normal
+2024-11-03T10:01:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,7902,False,normal
+2024-11-03T10:42:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,14050,False,normal
+2024-11-03T10:49:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,5753,False,normal
+2024-11-03T11:11:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,2297,False,normal
+2024-11-03T11:27:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,10213,False,normal
+2024-11-03T11:30:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,7572,False,normal
+2024-11-03T11:59:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,1616,False,normal
+2024-11-04T08:44:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,5355,False,normal
+2024-11-04T08:45:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,4395,False,normal
+2024-11-04T09:00:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,14214,False,normal
+2024-11-04T09:04:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,13397,False,normal
+2024-11-04T09:25:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,3796,False,normal
+2024-11-04T09:27:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,12799,False,normal
+2024-11-04T09:28:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,820,False,normal
+2024-11-04T09:55:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,453,False,normal
+2024-11-04T10:11:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,4483,False,normal
+2024-11-04T10:35:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,3636,False,normal
+2024-11-04T11:29:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,4891,False,normal
+2024-11-04T11:35:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,2996,False,normal
+2024-11-05T08:41:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,5661,False,normal
+2024-11-05T09:18:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,12696,False,normal
+2024-11-05T09:30:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,9440,False,normal
+2024-11-05T10:19:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,2721,False,normal
+2024-11-05T10:59:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,3766,False,normal
+2024-11-05T11:36:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,9458,False,normal
+2024-11-05T11:51:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,9759,False,normal
+2024-11-05T14:25:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,7101,False,normal
+2024-11-06T08:58:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,1254,False,normal
+2024-11-06T09:23:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,7572,False,normal
+2024-11-06T09:55:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,1759,False,normal
+2024-11-06T09:56:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,2608,False,normal
+2024-11-06T10:54:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,13105,False,normal
+2024-11-06T11:18:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,1483,False,normal
+2024-11-06T11:26:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,7637,False,normal
+2024-11-06T12:29:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,5093,False,normal
+2024-11-07T07:35:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,187,False,normal
+2024-11-07T08:45:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,8025,False,normal
+2024-11-07T09:00:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,10375,False,normal
+2024-11-07T10:24:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,5455,False,normal
+2024-11-07T10:27:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,8036,False,normal
+2024-11-07T11:17:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,10293,False,normal
+2024-11-07T13:24:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,3785,False,normal
+2024-11-08T08:51:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,12709,False,normal
+2024-11-08T09:30:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,4947,False,normal
+2024-11-08T09:59:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,8619,False,normal
+2024-11-08T10:00:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,1135,False,normal
+2024-11-08T10:24:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,11654,False,normal
+2024-11-08T11:27:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,1517,False,normal
+2024-11-08T11:37:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,9823,False,normal
+2024-11-08T12:26:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,2980,False,normal
+2024-11-09T07:59:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,10778,False,normal
+2024-11-09T08:39:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,10917,False,normal
+2024-11-09T08:43:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,2825,False,normal
+2024-11-09T09:08:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,5186,False,normal
+2024-11-09T10:16:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,9618,False,normal
+2024-11-09T10:28:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,1477,False,normal
+2024-11-09T11:06:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,8522,False,normal
+2024-11-09T11:51:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,7025,False,normal
+2024-11-09T13:23:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,13159,False,normal
+2024-11-10T08:21:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,2778,False,normal
+2024-11-10T08:29:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,10765,False,normal
+2024-11-10T09:15:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,4696,False,normal
+2024-11-10T09:18:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,792,False,normal
+2024-11-10T10:59:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,1633,False,normal
+2024-11-10T11:31:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,13641,False,normal
+2024-11-10T11:37:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,771,False,normal
+2024-11-10T11:57:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,4407,False,normal
+2024-11-10T11:59:00+00:00,u007,morgan.ali,203.0.113.31,"Dubai, AE",Windows laptop,success,0,2825,False,normal
+2024-11-10T13:53:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,1244,False,normal
+2024-11-10T13:55:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,8557,False,normal
+2024-11-11T07:50:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,12240,False,normal
+2024-11-11T08:24:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,6201,False,normal
+2024-11-11T08:42:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,3416,False,normal
+2024-11-11T08:44:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,4429,False,normal
+2024-11-11T10:57:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,10577,False,normal
+2024-11-11T11:48:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,12249,False,normal
+2024-11-11T12:25:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,6083,False,normal
+2024-11-11T13:51:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,4060,False,normal
+2024-11-12T07:26:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,10340,False,normal
+2024-11-12T07:49:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,12054,False,normal
+2024-11-12T08:34:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,8713,False,normal
+2024-11-12T08:37:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,10023,False,normal
+2024-11-12T08:56:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,3582,False,normal
+2024-11-12T09:22:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,1671,False,normal
+2024-11-12T09:26:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,6858,False,normal
+2024-11-12T09:30:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,failed,1,0,False,normal
+2024-11-12T09:56:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,1308,False,normal
+2024-11-12T11:20:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,12513,False,normal
+2024-11-12T11:36:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,8285,False,normal
+2024-11-12T11:59:00+00:00,u009,drew.wilson,203.0.113.31,"Sydney, AU",MacBook,success,0,14035,False,normal
+2024-11-12T12:16:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,1746,False,normal
+2024-11-12T12:29:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,2285,False,normal
+2024-11-12T14:50:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,499,False,normal
+2024-11-13T08:18:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,13925,False,normal
+2024-11-13T09:51:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,failed,1,0,False,normal
+2024-11-13T10:33:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,10848,False,normal
+2024-11-13T10:34:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,10450,False,normal
+2024-11-13T11:28:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,6028,False,normal
+2024-11-13T13:21:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,13299,False,normal
+2024-11-14T08:10:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,14046,False,normal
+2024-11-14T09:52:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,7575,False,normal
+2024-11-14T09:56:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,3681,False,normal
+2024-11-14T10:05:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,6334,False,normal
+2024-11-14T10:10:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,2856,False,normal
+2024-11-14T12:45:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,783,False,normal
+2024-11-15T08:49:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,failed,1,0,False,normal
+2024-11-15T09:28:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,1583,False,normal
+2024-11-15T09:46:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,1824,False,normal
+2024-11-15T10:32:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,5728,False,normal
+2024-11-15T10:34:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,13022,False,normal
+2024-11-15T10:45:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,1681,False,normal
+2024-11-15T11:12:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,2170,False,normal
+2024-11-15T11:34:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,13629,False,normal
+2024-11-15T11:36:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,4056,False,normal
+2024-11-15T11:55:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,12780,False,normal
+2024-11-15T12:30:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,7674,False,normal
+2024-11-15T12:41:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,6001,False,normal
+2024-11-15T13:59:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,2930,False,normal
+2024-11-16T08:20:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,6403,False,normal
+2024-11-16T09:05:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,714,False,normal
+2024-11-16T09:13:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,3919,False,normal
+2024-11-16T10:40:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,949,False,normal
+2024-11-16T10:56:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,7379,False,normal
+2024-11-16T12:23:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,11144,False,normal
+2024-11-16T12:46:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,9229,False,normal
+2024-11-17T08:03:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,11934,False,normal
+2024-11-17T08:04:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,7625,False,normal
+2024-11-17T09:09:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,1988,False,normal
+2024-11-17T09:27:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,2397,False,normal
+2024-11-17T09:32:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,6465,False,normal
+2024-11-17T09:43:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,11404,False,normal
+2024-11-17T10:31:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,594,False,normal
+2024-11-17T10:40:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,3385,False,normal
+2024-11-17T10:49:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,715,False,normal
+2024-11-17T10:55:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,4629,False,normal
+2024-11-17T11:14:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,14300,False,normal
+2024-11-17T11:39:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,failed,1,0,False,normal
+2024-11-17T12:05:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,10808,False,normal
+2024-11-18T08:57:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,13326,False,normal
+2024-11-18T09:18:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,1472,False,normal
+2024-11-18T09:39:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,12929,False,normal
+2024-11-18T10:19:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,8475,False,normal
+2024-11-18T13:40:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,5416,False,normal
+2024-11-18T14:00:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,8377,False,normal
+2024-11-19T08:50:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,2430,False,normal
+2024-11-19T09:03:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,1852,False,normal
+2024-11-19T10:47:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,11170,False,normal
+2024-11-19T10:51:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,6048,False,normal
+2024-11-19T11:26:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,12509,False,normal
+2024-11-19T12:21:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,12002,False,normal
+2024-11-19T12:45:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,9555,False,normal
+2024-11-20T08:13:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,13405,False,normal
+2024-11-20T08:14:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,11370,False,normal
+2024-11-20T08:55:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,13934,False,normal
+2024-11-20T09:12:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,3075,False,normal
+2024-11-20T09:16:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,10219,False,normal
+2024-11-20T11:13:00+00:00,u012,skyler.jones,198.51.100.22,"Vancouver, CA",iPad,success,0,9233,False,normal
+2024-11-20T12:02:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,4160,False,normal
+2024-11-20T12:44:00+00:00,u007,morgan.ali,203.0.113.31,"Dubai, AE",Windows laptop,success,0,7989,False,normal
+2024-11-21T07:05:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,1214,False,normal
+2024-11-21T08:00:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,11617,False,normal
+2024-11-21T08:38:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,6418,False,normal
+2024-11-21T09:34:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,2684,False,normal
+2024-11-21T10:54:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,14020,False,normal
+2024-11-21T10:54:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,8242,False,normal
+2024-11-21T10:59:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,1382,False,normal
+2024-11-21T11:08:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,3118,False,normal
+2024-11-21T12:16:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,1410,False,normal
+2024-11-21T12:26:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,3689,False,normal
+2024-11-21T12:54:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,5730,False,normal
+2024-11-22T08:05:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,10989,False,normal
+2024-11-22T08:43:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,7929,False,normal
+2024-11-22T09:04:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,9800,False,normal
+2024-11-22T11:51:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,7821,False,normal
+2024-11-22T12:32:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,5897,False,normal
+2024-11-22T12:57:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,3762,False,normal
+2024-11-23T08:38:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,7711,False,normal
+2024-11-23T08:45:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,13070,False,normal
+2024-11-23T09:11:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,8160,False,normal
+2024-11-23T09:42:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,8882,False,normal
+2024-11-23T09:59:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,693,False,normal
+2024-11-23T10:10:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,2740,False,normal
+2024-11-23T10:30:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,2753,False,normal
+2024-11-23T10:58:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,898,False,normal
+2024-11-23T11:09:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,7093,False,normal
+2024-11-23T12:17:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,8397,False,normal
+2024-11-23T12:34:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,7351,False,normal
+2024-11-23T14:04:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,failed,1,0,False,normal
+2024-11-24T08:06:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,6385,False,normal
+2024-11-24T09:45:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,931,False,normal
+2024-11-24T10:30:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,7265,False,normal
+2024-11-24T10:34:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,13107,False,normal
+2024-11-24T10:46:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,10679,False,normal
+2024-11-24T12:27:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,12295,False,normal
+2024-11-25T08:21:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,12501,False,normal
+2024-11-25T08:50:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,7400,False,normal
+2024-11-25T09:05:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,8611,False,normal
+2024-11-25T10:09:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,9055,False,normal
+2024-11-25T10:27:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,7274,False,normal
+2024-11-25T10:44:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,13420,False,normal
+2024-11-25T10:45:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,6806,False,normal
+2024-11-25T10:55:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,10552,False,normal
+2024-11-25T13:46:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,4952,False,normal
+2024-11-26T08:24:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,10398,False,normal
+2024-11-26T09:26:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,failed,1,0,False,normal
+2024-11-26T10:07:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,13365,False,normal
+2024-11-26T10:22:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,13653,False,normal
+2024-11-26T10:46:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,13961,False,normal
+2024-11-26T11:27:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,10761,False,normal
+2024-11-26T12:14:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,8847,False,normal
+2024-11-26T12:37:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,7407,False,normal
+2024-11-27T07:17:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,8290,False,normal
+2024-11-27T08:22:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,759,False,normal
+2024-11-27T09:27:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,7621,False,normal
+2024-11-27T09:31:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,1343,False,normal
+2024-11-27T10:02:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,7912,False,normal
+2024-11-27T10:22:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,2911,False,normal
+2024-11-27T10:37:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,2336,False,normal
+2024-11-27T10:53:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,1701,False,normal
+2024-11-27T11:12:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,8520,False,normal
+2024-11-28T07:33:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,12659,False,normal
+2024-11-28T07:59:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,9544,False,normal
+2024-11-28T09:03:00+00:00,u004,taylor.reed,198.51.100.10,"Berlin, DE",Linux workstation,success,0,5936,False,normal
+2024-11-28T09:21:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,7460,False,normal
+2024-11-28T09:31:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,3942,False,normal
+2024-11-28T09:49:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,8972,False,normal
+2024-11-28T09:54:00+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,success,0,12560,False,normal
+2024-11-28T10:20:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,704,False,normal
+2024-11-28T10:40:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,12665,False,normal
+2024-11-28T11:28:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,6348,False,normal
+2024-11-28T11:30:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,12534,False,normal
+2024-11-28T11:36:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,7879,False,normal
+2024-11-28T11:48:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,12872,False,normal
+2024-11-28T12:20:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,8813,False,normal
+2024-11-28T14:21:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,failed,1,0,False,normal
+2024-11-29T08:13:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,7262,False,normal
+2024-11-29T09:59:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,7468,False,normal
+2024-11-29T10:21:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,3065,False,normal
+2024-11-29T10:41:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,10243,False,normal
+2024-11-29T10:42:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,6812,False,normal
+2024-11-29T10:55:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,9302,False,normal
+2024-11-29T10:58:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,13981,False,normal
+2024-11-29T11:11:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,14001,False,normal
+2024-11-29T11:14:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,8379,False,normal
+2024-11-29T11:17:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,9150,False,normal
+2024-11-29T11:21:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,7178,False,normal
+2024-11-29T11:33:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,failed,1,0,False,normal
+2024-11-29T11:48:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,9415,False,normal
+2024-11-29T11:49:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,8490,False,normal
+2024-11-29T12:04:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,13358,False,normal
+2024-11-29T12:15:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,7096,False,normal
+2024-11-29T13:54:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,187,False,normal
+2024-11-30T07:12:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,1842,False,normal
+2024-11-30T09:39:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,1468,False,normal
+2024-11-30T09:51:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,13240,False,normal
+2024-11-30T10:17:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,6121,False,normal
+2024-11-30T11:41:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,693,False,normal
+2024-11-30T11:46:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,1477,False,normal
+2024-11-30T12:14:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,6342,False,normal
+2024-11-30T12:54:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,11015,False,normal
+2024-11-30T14:05:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,10483,False,normal
+2024-11-30T14:55:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,8466,False,normal
+2024-12-01T08:46:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,failed,1,0,False,normal
+2024-12-01T09:17:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,4804,False,normal
+2024-12-01T09:27:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,2116,False,normal
+2024-12-01T09:38:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,2041,False,normal
+2024-12-01T10:11:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,745,False,normal
+2024-12-01T10:28:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,14209,False,normal
+2024-12-01T10:48:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,1587,False,normal
+2024-12-01T10:56:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,6420,False,normal
+2024-12-01T11:02:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,462,False,normal
+2024-12-01T11:11:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,9491,False,normal
+2024-12-01T11:35:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,1255,False,normal
+2024-12-01T11:51:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,8167,False,normal
+2024-12-01T12:46:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,12045,False,normal
+2024-12-02T08:29:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,9368,False,normal
+2024-12-02T10:24:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,2311,False,normal
+2024-12-02T10:32:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,9059,False,normal
+2024-12-02T10:39:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,11744,False,normal
+2024-12-02T11:14:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,8778,False,normal
+2024-12-03T08:24:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,6439,False,normal
+2024-12-03T08:27:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,4835,False,normal
+2024-12-03T08:27:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,215,False,normal
+2024-12-03T08:47:00+00:00,u003,sam.patel,192.0.2.27,"London, UK",Windows laptop,success,0,6920,False,normal
+2024-12-03T09:38:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,507,False,normal
+2024-12-03T09:56:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,11225,False,normal
+2024-12-03T10:24:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,13188,False,normal
+2024-12-03T10:31:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,13847,False,normal
+2024-12-03T10:46:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,4077,False,normal
+2024-12-03T10:46:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,3732,False,normal
+2024-12-03T10:50:00+00:00,u005,casey.lee,192.0.2.18,"Singapore, SG",MacBook,success,0,12585,False,normal
+2024-12-03T11:32:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,12956,False,normal
+2024-12-03T12:23:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,2661,False,normal
+2024-12-03T12:51:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,13859,False,normal
+2024-12-03T13:45:00+00:00,u007,morgan.ali,203.0.113.31,"Dubai, AE",Windows laptop,success,0,11626,False,normal
+2024-12-04T07:06:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,8192,False,normal
+2024-12-04T09:17:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,2603,False,normal
+2024-12-04T09:31:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,4234,False,normal
+2024-12-04T10:14:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,8393,False,normal
+2024-12-04T10:23:00+00:00,u001,alex.morgan,198.51.100.22,"New York, US",Windows laptop,success,0,9866,False,normal
+2024-12-04T10:31:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,6352,False,normal
+2024-12-04T10:47:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,9467,False,normal
+2024-12-04T10:52:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,9414,False,normal
+2024-12-04T10:53:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,failed,1,0,False,normal
+2024-12-04T11:33:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,9229,False,normal
+2024-12-04T11:37:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,1647,False,normal
+2024-12-04T13:37:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,13669,False,normal
+2024-12-04T14:56:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,10263,False,normal
+2024-12-05T08:30:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,6804,False,normal
+2024-12-05T09:24:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,4633,False,normal
+2024-12-05T10:51:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,227,False,normal
+2024-12-05T10:53:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,3268,False,normal
+2024-12-05T10:58:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,9425,False,normal
+2024-12-05T11:03:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,1547,False,normal
+2024-12-05T11:31:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,12141,False,normal
+2024-12-05T11:35:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,8208,False,normal
+2024-12-05T11:52:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,11827,False,normal
+2024-12-05T12:10:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,6093,False,normal
+2024-12-06T07:41:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,134,False,normal
+2024-12-06T09:04:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,7082,False,normal
+2024-12-06T09:18:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,8159,False,normal
+2024-12-06T09:19:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,12025,False,normal
+2024-12-06T10:17:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,6436,False,normal
+2024-12-06T10:44:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,1802,False,normal
+2024-12-06T10:44:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,11552,False,normal
+2024-12-06T12:26:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,2051,False,normal
+2024-12-06T13:45:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,6065,False,normal
+2024-12-07T09:08:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,13826,False,normal
+2024-12-07T09:32:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,6868,False,normal
+2024-12-07T10:08:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,7708,False,normal
+2024-12-07T10:32:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,2760,False,normal
+2024-12-07T10:42:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,failed,1,0,False,normal
+2024-12-07T10:44:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,2869,False,normal
+2024-12-07T11:19:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,3648,False,normal
+2024-12-07T13:09:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,13196,False,normal
+2024-12-07T14:03:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,12776,False,normal
+2024-12-08T09:40:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,12760,False,normal
+2024-12-08T10:09:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,3765,False,normal
+2024-12-08T10:18:00+00:00,u008,riley.garcia,198.51.100.10,"Madrid, ES",iPhone,success,0,7513,False,normal
+2024-12-08T10:19:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,14086,False,normal
+2024-12-08T10:40:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,5310,False,normal
+2024-12-08T11:08:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,2547,False,normal
+2024-12-08T12:58:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,0,11039,False,normal
+2024-12-08T13:52:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,8062,False,normal
+2024-12-09T08:10:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,6543,False,normal
+2024-12-09T08:35:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,4347,False,normal
+2024-12-09T08:50:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,550,False,normal
+2024-12-09T08:59:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,11742,False,normal
+2024-12-09T09:18:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,1893,False,normal
+2024-12-09T09:28:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,12286,False,normal
+2024-12-09T09:30:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,11577,False,normal
+2024-12-09T10:20:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,7708,False,normal
+2024-12-09T10:57:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,797,False,normal
+2024-12-09T11:38:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,8520,False,normal
+2024-12-09T14:45:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,10846,False,normal
+2024-12-10T08:11:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,failed,1,0,False,normal
+2024-12-10T08:14:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,4138,False,normal
+2024-12-10T09:19:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,909,False,normal
+2024-12-10T10:07:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,1477,False,normal
+2024-12-10T10:22:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,3571,False,normal
+2024-12-10T10:38:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,12444,False,normal
+2024-12-10T11:30:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,10359,False,normal
+2024-12-10T11:49:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,11569,False,normal
+2024-12-10T12:42:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,5696,False,normal
+2024-12-11T08:43:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,5378,False,normal
+2024-12-11T09:07:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,8493,False,normal
+2024-12-11T09:14:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,12320,False,normal
+2024-12-11T09:37:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,2665,False,normal
+2024-12-11T09:46:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,7723,False,normal
+2024-12-11T10:42:00+00:00,u005,casey.lee,198.51.100.10,"Singapore, SG",MacBook,success,0,14055,False,normal
+2024-12-11T14:22:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,1107,False,normal
+2024-12-12T08:30:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,9751,False,normal
+2024-12-12T09:16:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,8040,False,normal
+2024-12-12T09:20:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,3667,False,normal
+2024-12-12T09:31:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,1807,False,normal
+2024-12-12T09:43:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,14365,False,normal
+2024-12-12T10:48:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,3714,False,normal
+2024-12-12T11:22:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,11700,False,normal
+2024-12-12T12:09:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,2232,False,normal
+2024-12-12T12:17:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,13814,False,normal
+2024-12-12T12:42:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,14245,False,normal
+2024-12-13T08:14:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,9891,False,normal
+2024-12-13T08:22:00+00:00,u003,sam.patel,198.51.100.10,"London, UK",Windows laptop,success,0,10711,False,normal
+2024-12-13T08:28:00+00:00,u010,avery.brown,203.0.113.44,"Chicago, US",Windows laptop,success,0,8017,False,normal
+2024-12-13T09:17:00+00:00,u010,avery.brown,203.0.113.31,"Chicago, US",Windows laptop,success,0,8865,False,normal
+2024-12-13T09:40:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,3748,False,normal
+2024-12-13T09:55:00+00:00,u002,jamie.chen,192.0.2.18,"Toronto, CA",MacBook,success,0,7549,False,normal
+2024-12-13T10:03:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,13091,False,normal
+2024-12-13T10:13:00+00:00,u011,quinn.davis,198.51.100.10,"Amsterdam, NL",Linux workstation,success,0,4546,False,normal
+2024-12-13T11:12:00+00:00,u006,jordan.kim,198.51.100.22,"Seoul, KR",Android phone,success,0,6580,False,normal
+2024-12-13T12:17:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,2303,False,normal
+2024-12-14T07:35:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,2172,False,normal
+2024-12-14T07:46:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,7125,False,normal
+2024-12-14T09:34:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,success,0,7016,False,normal
+2024-12-14T10:00:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,8046,False,normal
+2024-12-14T11:26:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,11635,False,normal
+2024-12-14T11:32:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,6836,False,normal
+2024-12-14T13:54:00+00:00,u005,casey.lee,203.0.113.31,"Singapore, SG",MacBook,success,0,6702,False,normal
+2024-12-15T07:47:00+00:00,u003,sam.patel,198.51.100.22,"London, UK",Windows laptop,success,0,8147,False,normal
+2024-12-15T08:48:00+00:00,u006,jordan.kim,203.0.113.44,"Seoul, KR",Android phone,success,0,2925,False,normal
+2024-12-15T10:43:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,11287,False,normal
+2024-12-15T10:49:00+00:00,u008,riley.garcia,203.0.113.44,"Madrid, ES",iPhone,success,0,8975,False,normal
+2024-12-15T10:55:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,2535,False,normal
+2024-12-15T11:57:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,4591,False,normal
+2024-12-15T11:59:00+00:00,u011,quinn.davis,203.0.113.31,"Amsterdam, NL",Linux workstation,success,0,10771,False,normal
+2024-12-15T14:15:00+00:00,u007,morgan.ali,203.0.113.44,"Dubai, AE",Windows laptop,success,0,1078,False,normal
+2024-12-16T09:00:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,11829,False,normal
+2024-12-16T09:18:00+00:00,u009,drew.wilson,198.51.100.22,"Sydney, AU",MacBook,success,0,12942,False,normal
+2024-12-16T09:41:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,13959,False,normal
+2024-12-16T12:56:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,3478,False,normal
+2024-12-17T08:18:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,13891,False,normal
+2024-12-17T08:26:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,7331,False,normal
+2024-12-17T09:17:00+00:00,u002,jamie.chen,203.0.113.31,"Toronto, CA",MacBook,success,0,2232,False,normal
+2024-12-17T09:29:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,success,0,13860,False,normal
+2024-12-17T09:46:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,10598,False,normal
+2024-12-17T10:31:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,1352,False,normal
+2024-12-17T10:35:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,8365,False,normal
+2024-12-17T11:23:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,7106,False,normal
+2024-12-17T11:34:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,659,False,normal
+2024-12-17T11:43:00+00:00,u009,drew.wilson,192.0.2.27,"Sydney, AU",MacBook,success,0,11360,False,normal
+2024-12-17T11:57:00+00:00,u002,jamie.chen,203.0.113.44,"Toronto, CA",MacBook,success,0,11567,False,normal
+2024-12-17T12:44:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,7916,False,normal
+2024-12-17T12:55:00+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,0,4775,False,normal
+2024-12-18T09:01:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,1215,False,normal
+2024-12-18T09:37:00+00:00,u011,quinn.davis,192.0.2.18,"Amsterdam, NL",Linux workstation,success,0,9922,False,normal
+2024-12-18T09:53:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,1644,False,normal
+2024-12-18T09:54:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,2868,False,normal
+2024-12-18T10:20:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,10923,False,normal
+2024-12-18T10:49:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,5442,False,normal
+2024-12-18T10:57:00+00:00,u006,jordan.kim,192.0.2.27,"Seoul, KR",Android phone,failed,1,0,False,normal
+2024-12-18T11:30:00+00:00,u007,morgan.ali,192.0.2.27,"Dubai, AE",Windows laptop,success,0,4612,False,normal
+2024-12-18T13:56:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,5191,False,normal
+2024-12-18T14:06:00+00:00,u007,morgan.ali,203.0.113.31,"Dubai, AE",Windows laptop,success,0,10416,False,normal
+2024-12-19T07:54:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,failed,1,0,False,normal
+2024-12-19T08:29:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,2493,False,normal
+2024-12-19T08:34:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,3932,False,normal
+2024-12-19T09:12:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,13372,False,normal
+2024-12-19T09:37:00+00:00,u003,sam.patel,203.0.113.31,"London, UK",Windows laptop,success,0,5090,False,normal
+2024-12-19T09:45:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,13210,False,normal
+2024-12-19T09:47:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,2084,False,normal
+2024-12-19T10:23:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,1192,False,normal
+2024-12-19T10:24:00+00:00,u006,jordan.kim,203.0.113.31,"Seoul, KR",Android phone,success,0,2517,False,normal
+2024-12-19T11:24:00+00:00,u009,drew.wilson,192.0.2.18,"Sydney, AU",MacBook,success,0,9831,False,normal
+2024-12-20T07:02:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,6231,False,normal
+2024-12-20T07:03:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,1044,False,normal
+2024-12-20T08:02:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,1667,False,normal
+2024-12-20T08:13:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,12335,False,normal
+2024-12-20T08:19:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,14391,False,normal
+2024-12-20T09:08:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,8338,False,normal
+2024-12-20T09:26:00+00:00,u010,avery.brown,192.0.2.27,"Chicago, US",Windows laptop,success,0,2094,False,normal
+2024-12-20T09:37:00+00:00,u002,jamie.chen,198.51.100.22,"Toronto, CA",MacBook,success,0,2895,False,normal
+2024-12-20T09:56:00+00:00,u008,riley.garcia,192.0.2.18,"Madrid, ES",iPhone,success,0,9292,False,normal
+2024-12-20T09:56:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,9734,False,normal
+2024-12-20T09:57:00+00:00,u011,quinn.davis,203.0.113.44,"Amsterdam, NL",Linux workstation,success,0,11798,False,normal
+2024-12-20T11:15:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,1415,False,normal
+2024-12-20T11:30:00+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,0,8398,False,normal
+2024-12-20T11:39:00+00:00,u012,skyler.jones,203.0.113.44,"Vancouver, CA",iPad,success,0,6974,False,normal
+2024-12-20T13:03:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,3798,False,normal
+2024-12-21T08:32:00+00:00,u001,alex.morgan,203.0.113.44,"New York, US",Windows laptop,success,0,4183,False,normal
+2024-12-21T09:22:00+00:00,u002,jamie.chen,198.51.100.10,"Toronto, CA",MacBook,success,0,11011,False,normal
+2024-12-21T09:35:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Windows laptop,success,0,9710,False,normal
+2024-12-21T10:27:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,4692,False,normal
+2024-12-21T10:54:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,4808,False,normal
+2024-12-21T11:19:00+00:00,u012,skyler.jones,198.51.100.10,"Vancouver, CA",iPad,success,0,3795,False,normal
+2024-12-21T11:40:00+00:00,u007,morgan.ali,192.0.2.18,"Dubai, AE",Windows laptop,success,0,4356,False,normal
+2024-12-21T12:58:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,6763,False,normal
+2024-12-22T08:20:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,5350,False,normal
+2024-12-22T08:52:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,5230,False,normal
+2024-12-22T09:13:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,8276,False,normal
+2024-12-22T09:17:00+00:00,u008,riley.garcia,203.0.113.31,"Madrid, ES",iPhone,success,0,12076,False,normal
+2024-12-22T09:48:00+00:00,u009,drew.wilson,198.51.100.10,"Sydney, AU",MacBook,success,0,12530,False,normal
+2024-12-22T12:03:00+00:00,u012,skyler.jones,192.0.2.18,"Vancouver, CA",iPad,success,0,7108,False,normal
+2024-12-23T08:47:00+00:00,u010,avery.brown,192.0.2.18,"Chicago, US",Windows laptop,success,0,7978,False,normal
+2024-12-23T09:19:00+00:00,u001,alex.morgan,198.51.100.10,"New York, US",Windows laptop,success,0,6825,False,normal
+2024-12-23T10:07:00+00:00,u006,jordan.kim,198.51.100.10,"Seoul, KR",Android phone,success,0,2542,False,normal
+2024-12-23T11:15:00+00:00,u006,jordan.kim,192.0.2.18,"Seoul, KR",Android phone,success,0,12394,False,normal
+2024-12-23T12:42:00+00:00,u012,skyler.jones,203.0.113.31,"Vancouver, CA",iPad,success,0,8490,False,normal
+2024-12-24T08:15:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,11483,False,normal
+2024-12-24T11:25:00+00:00,u012,skyler.jones,192.0.2.27,"Vancouver, CA",iPad,success,0,4740,False,normal
+2024-12-24T12:05:00+00:00,u009,drew.wilson,203.0.113.44,"Sydney, AU",MacBook,success,0,8603,False,normal
+2024-12-24T12:51:00+00:00,u007,morgan.ali,198.51.100.10,"Dubai, AE",Windows laptop,success,0,6725,False,normal
+2024-12-25T08:14:00+00:00,u010,avery.brown,198.51.100.10,"Chicago, US",Windows laptop,success,0,8144,False,normal
+2024-12-25T08:18:00+00:00,u008,riley.garcia,192.0.2.27,"Madrid, ES",iPhone,success,0,3163,False,normal
+2024-12-25T08:26:00+00:00,u010,avery.brown,198.51.100.22,"Chicago, US",Windows laptop,failed,1,0,False,normal
+2024-12-25T08:58:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,1145,False,normal
+2024-12-25T09:12:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,477,False,normal
+2024-12-25T09:26:00+00:00,u001,alex.morgan,203.0.113.31,"New York, US",Windows laptop,success,0,4329,False,normal
+2024-12-25T10:08:00+00:00,u002,jamie.chen,192.0.2.27,"Toronto, CA",MacBook,success,0,5725,False,normal
+2024-12-25T10:18:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,success,0,7333,False,normal
+2024-12-25T12:53:00+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,0,2029,False,normal
+2024-12-26T07:00:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,failed,1,0,False,normal
+2024-12-26T08:13:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,4146,False,normal
+2024-12-26T08:35:00+00:00,u003,sam.patel,203.0.113.44,"London, UK",Windows laptop,success,0,12933,False,normal
+2024-12-26T08:53:00+00:00,u001,alex.morgan,192.0.2.27,"New York, US",Windows laptop,success,0,12840,False,normal
+2024-12-26T08:57:00+00:00,u011,quinn.davis,192.0.2.27,"Amsterdam, NL",Linux workstation,success,0,5392,False,normal
+2024-12-26T09:38:00+00:00,u008,riley.garcia,198.51.100.22,"Madrid, ES",iPhone,success,0,9809,False,normal
+2024-12-26T10:52:00+00:00,u011,quinn.davis,198.51.100.22,"Amsterdam, NL",Linux workstation,success,0,13704,False,normal
+2024-12-26T12:36:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,success,0,3312,False,normal
+2024-12-26T12:46:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,9490,False,normal
+2024-12-26T13:02:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,success,0,7530,False,normal
+2024-12-26T14:27:00+00:00,u007,morgan.ali,198.51.100.22,"Dubai, AE",Windows laptop,success,0,7008,False,normal
+2025-01-01T03:00:00+00:00,u001,alex.morgan,192.0.2.18,"New York, US",Windows laptop,success,0,12955,True,midnight_login
+2025-01-01T13:07:00+00:00,u002,jamie.chen,198.51.100.22,"Lagos, NG",MacBook,success,0,10483,True,new_location
+2025-01-01T13:13:00+00:00,u003,sam.patel,192.0.2.18,"London, UK",Unknown Linux device,success,0,1939,True,new_device
+2025-01-01T15:00:00+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,failed,1,0,True,login_burst
+2025-01-01T15:00:03+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,failed,1,0,True,login_burst
+2025-01-01T15:00:06+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,failed,1,0,True,login_burst
+2025-01-01T15:00:09+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,failed,1,0,True,login_burst
+2025-01-01T15:00:12+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,failed,1,0,True,login_burst
+2025-01-01T15:00:15+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,failed,1,0,True,login_burst
+2025-01-01T15:00:18+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,failed,1,0,True,login_burst
+2025-01-01T15:00:21+00:00,u004,taylor.reed,192.0.2.18,"Berlin, DE",Linux workstation,failed,1,0,True,login_burst
+2025-01-01T15:00:24+00:00,u004,taylor.reed,203.0.113.44,"Berlin, DE",Linux workstation,success,1,1607,True,login_burst
+2025-01-01T15:00:27+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,1,2032,True,login_burst
+2025-01-01T15:00:30+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,1,1114,True,login_burst
+2025-01-01T15:00:33+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,1,7163,True,login_burst
+2025-01-01T15:00:36+00:00,u004,taylor.reed,198.51.100.22,"Berlin, DE",Linux workstation,success,1,1273,True,login_burst
+2025-01-01T15:00:39+00:00,u004,taylor.reed,203.0.113.31,"Berlin, DE",Linux workstation,success,1,10454,True,login_burst
+2025-01-01T15:00:42+00:00,u004,taylor.reed,192.0.2.27,"Berlin, DE",Linux workstation,success,1,8007,True,login_burst
+2025-01-01T17:00:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,failed,1,0,True,consecutive_failures
+2025-01-01T17:02:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,failed,2,0,True,consecutive_failures
+2025-01-01T17:04:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,failed,3,0,True,consecutive_failures
+2025-01-01T17:06:00+00:00,u005,casey.lee,198.51.100.22,"Singapore, SG",MacBook,failed,4,0,True,consecutive_failures
+2025-01-01T17:08:00+00:00,u005,casey.lee,192.0.2.27,"Singapore, SG",MacBook,failed,5,0,True,consecutive_failures
+2025-01-01T17:10:00+00:00,u005,casey.lee,203.0.113.44,"Singapore, SG",MacBook,failed,6,0,True,consecutive_failures

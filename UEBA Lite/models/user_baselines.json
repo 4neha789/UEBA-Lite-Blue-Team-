@@ -1,0 +1,619 @@
+{
+  "schema_version": 4,
+  "source_fingerprint": "d8ca230742191d20d783452df2f7d1f68f52d978c4d2006630f3e42184d39df2",
+  "training_cutoff": "2024-11-30T14:15:00+00:00",
+  "users": {
+    "u001": {
+      "username": "alex.morgan",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 8.83,
+      "normal_hour_min": 8.0,
+      "normal_hour_max": 10.0,
+      "frequent_locations": [
+        "New York, US"
+      ],
+      "frequent_devices": [
+        "Windows laptop"
+      ],
+      "common_devices": [
+        "Windows laptop"
+      ],
+      "known_locations": [
+        "New York, US"
+      ],
+      "known_devices": [
+        "Windows laptop"
+      ],
+      "frequent_ips": [
+        "198.51.100.22",
+        "192.0.2.27",
+        "198.51.100.10",
+        "203.0.113.44",
+        "192.0.2.18"
+      ],
+      "common_ips": [
+        "198.51.100.22",
+        "192.0.2.27",
+        "198.51.100.10",
+        "203.0.113.44",
+        "192.0.2.18"
+      ],
+      "known_ips": [
+        "203.0.113.31",
+        "203.0.113.44",
+        "198.51.100.22",
+        "192.0.2.27",
+        "198.51.100.10",
+        "192.0.2.18"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.86,
+      "average_session_duration": 8111.27,
+      "failed_login_frequency": 0.0667,
+      "training_event_count": 75
+    },
+    "u002": {
+      "username": "jamie.chen",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 10.05,
+      "normal_hour_min": 9.0,
+      "normal_hour_max": 11.0,
+      "frequent_locations": [
+        "Toronto, CA"
+      ],
+      "frequent_devices": [
+        "MacBook"
+      ],
+      "common_devices": [
+        "MacBook"
+      ],
+      "known_locations": [
+        "Toronto, CA"
+      ],
+      "known_devices": [
+        "MacBook"
+      ],
+      "frequent_ips": [
+        "203.0.113.44",
+        "203.0.113.31",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.22"
+      ],
+      "common_ips": [
+        "203.0.113.44",
+        "203.0.113.31",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.22"
+      ],
+      "known_ips": [
+        "192.0.2.27",
+        "198.51.100.10",
+        "192.0.2.18",
+        "198.51.100.22",
+        "203.0.113.31",
+        "203.0.113.44"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.85,
+      "average_session_duration": 7401.12,
+      "failed_login_frequency": 0.0395,
+      "training_event_count": 76
+    },
+    "u003": {
+      "username": "sam.patel",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 7.98,
+      "normal_hour_min": 7.0,
+      "normal_hour_max": 9.0,
+      "frequent_locations": [
+        "London, UK"
+      ],
+      "frequent_devices": [
+        "Windows laptop"
+      ],
+      "common_devices": [
+        "Windows laptop"
+      ],
+      "known_locations": [
+        "London, UK"
+      ],
+      "known_devices": [
+        "Windows laptop"
+      ],
+      "frequent_ips": [
+        "198.51.100.22",
+        "198.51.100.10",
+        "203.0.113.31",
+        "192.0.2.27",
+        "203.0.113.44"
+      ],
+      "common_ips": [
+        "198.51.100.22",
+        "198.51.100.10",
+        "203.0.113.31",
+        "192.0.2.27",
+        "203.0.113.44"
+      ],
+      "known_ips": [
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.10",
+        "198.51.100.22",
+        "203.0.113.31",
+        "203.0.113.44"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.91,
+      "average_session_duration": 7334.36,
+      "failed_login_frequency": 0.0741,
+      "training_event_count": 81
+    },
+    "u004": {
+      "username": "taylor.reed",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 10.49,
+      "normal_hour_min": 9.0,
+      "normal_hour_max": 12.0,
+      "frequent_locations": [
+        "Berlin, DE"
+      ],
+      "frequent_devices": [
+        "Linux workstation"
+      ],
+      "common_devices": [
+        "Linux workstation"
+      ],
+      "known_locations": [
+        "Berlin, DE"
+      ],
+      "known_devices": [
+        "Linux workstation"
+      ],
+      "frequent_ips": [
+        "198.51.100.22",
+        "203.0.113.31",
+        "192.0.2.27",
+        "198.51.100.10",
+        "192.0.2.18"
+      ],
+      "common_ips": [
+        "198.51.100.22",
+        "203.0.113.31",
+        "192.0.2.27",
+        "198.51.100.10",
+        "192.0.2.18"
+      ],
+      "known_ips": [
+        "192.0.2.27",
+        "198.51.100.22",
+        "203.0.113.31",
+        "192.0.2.18",
+        "203.0.113.44",
+        "198.51.100.10"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.96,
+      "average_session_duration": 7007.01,
+      "failed_login_frequency": 0.0235,
+      "training_event_count": 85
+    },
+    "u005": {
+      "username": "casey.lee",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 11.56,
+      "normal_hour_min": 10.0,
+      "normal_hour_max": 13.0,
+      "frequent_locations": [
+        "Singapore, SG"
+      ],
+      "frequent_devices": [
+        "MacBook"
+      ],
+      "common_devices": [
+        "MacBook"
+      ],
+      "known_locations": [
+        "Singapore, SG"
+      ],
+      "known_devices": [
+        "MacBook"
+      ],
+      "frequent_ips": [
+        "198.51.100.22",
+        "203.0.113.31",
+        "198.51.100.10",
+        "192.0.2.18",
+        "203.0.113.44"
+      ],
+      "common_ips": [
+        "198.51.100.22",
+        "203.0.113.31",
+        "198.51.100.10",
+        "192.0.2.18",
+        "203.0.113.44"
+      ],
+      "known_ips": [
+        "203.0.113.31",
+        "192.0.2.27",
+        "198.51.100.10",
+        "192.0.2.18",
+        "203.0.113.44",
+        "198.51.100.22"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.92,
+      "average_session_duration": 6877.68,
+      "failed_login_frequency": 0.0,
+      "training_event_count": 82
+    },
+    "u006": {
+      "username": "jordan.kim",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 9.48,
+      "normal_hour_min": 8.0,
+      "normal_hour_max": 11.0,
+      "frequent_locations": [
+        "Seoul, KR"
+      ],
+      "frequent_devices": [
+        "Android phone"
+      ],
+      "common_devices": [
+        "Android phone"
+      ],
+      "known_locations": [
+        "Seoul, KR"
+      ],
+      "known_devices": [
+        "Android phone"
+      ],
+      "frequent_ips": [
+        "203.0.113.31",
+        "203.0.113.44",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.10"
+      ],
+      "common_ips": [
+        "203.0.113.31",
+        "203.0.113.44",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.10"
+      ],
+      "known_ips": [
+        "203.0.113.44",
+        "198.51.100.10",
+        "203.0.113.31",
+        "192.0.2.18",
+        "192.0.2.27",
+        "198.51.100.22"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.94,
+      "average_session_duration": 6710.31,
+      "failed_login_frequency": 0.037,
+      "training_event_count": 81
+    },
+    "u007": {
+      "username": "morgan.ali",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 12.3,
+      "normal_hour_min": 11.0,
+      "normal_hour_max": 14.0,
+      "frequent_locations": [
+        "Dubai, AE"
+      ],
+      "frequent_devices": [
+        "Windows laptop"
+      ],
+      "common_devices": [
+        "Windows laptop"
+      ],
+      "known_locations": [
+        "Dubai, AE"
+      ],
+      "known_devices": [
+        "Windows laptop"
+      ],
+      "frequent_ips": [
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.10",
+        "203.0.113.44",
+        "198.51.100.22"
+      ],
+      "common_ips": [
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.10",
+        "203.0.113.44",
+        "198.51.100.22"
+      ],
+      "known_ips": [
+        "203.0.113.44",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.22",
+        "198.51.100.10",
+        "203.0.113.31"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.93,
+      "average_session_duration": 7071.42,
+      "failed_login_frequency": 0.0494,
+      "training_event_count": 81
+    },
+    "u008": {
+      "username": "riley.garcia",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 9.01,
+      "normal_hour_min": 8.0,
+      "normal_hour_max": 10.0,
+      "frequent_locations": [
+        "Madrid, ES"
+      ],
+      "frequent_devices": [
+        "iPhone"
+      ],
+      "common_devices": [
+        "iPhone"
+      ],
+      "known_locations": [
+        "Madrid, ES"
+      ],
+      "known_devices": [
+        "iPhone"
+      ],
+      "frequent_ips": [
+        "203.0.113.44",
+        "198.51.100.10",
+        "203.0.113.31",
+        "198.51.100.22",
+        "192.0.2.18"
+      ],
+      "common_ips": [
+        "203.0.113.44",
+        "198.51.100.10",
+        "203.0.113.31",
+        "198.51.100.22",
+        "192.0.2.18"
+      ],
+      "known_ips": [
+        "203.0.113.31",
+        "203.0.113.44",
+        "192.0.2.27",
+        "198.51.100.22",
+        "198.51.100.10",
+        "192.0.2.18"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.89,
+      "average_session_duration": 7030.42,
+      "failed_login_frequency": 0.0256,
+      "training_event_count": 78
+    },
+    "u009": {
+      "username": "drew.wilson",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 10.47,
+      "normal_hour_min": 9.0,
+      "normal_hour_max": 12.0,
+      "frequent_locations": [
+        "Sydney, AU"
+      ],
+      "frequent_devices": [
+        "MacBook"
+      ],
+      "common_devices": [
+        "MacBook"
+      ],
+      "known_locations": [
+        "Sydney, AU"
+      ],
+      "known_devices": [
+        "MacBook"
+      ],
+      "frequent_ips": [
+        "203.0.113.44",
+        "198.51.100.22",
+        "192.0.2.18",
+        "203.0.113.31",
+        "192.0.2.27"
+      ],
+      "common_ips": [
+        "203.0.113.44",
+        "198.51.100.22",
+        "192.0.2.18",
+        "203.0.113.31",
+        "192.0.2.27"
+      ],
+      "known_ips": [
+        "198.51.100.22",
+        "203.0.113.44",
+        "203.0.113.31",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.10"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.91,
+      "average_session_duration": 7395.89,
+      "failed_login_frequency": 0.0123,
+      "training_event_count": 81
+    },
+    "u010": {
+      "username": "avery.brown",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 8.39,
+      "normal_hour_min": 7.0,
+      "normal_hour_max": 10.0,
+      "frequent_locations": [
+        "Chicago, US"
+      ],
+      "frequent_devices": [
+        "Windows laptop"
+      ],
+      "common_devices": [
+        "Windows laptop"
+      ],
+      "known_locations": [
+        "Chicago, US"
+      ],
+      "known_devices": [
+        "Windows laptop"
+      ],
+      "frequent_ips": [
+        "198.51.100.10",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.22",
+        "203.0.113.31"
+      ],
+      "common_ips": [
+        "198.51.100.10",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.22",
+        "203.0.113.31"
+      ],
+      "known_ips": [
+        "192.0.2.27",
+        "198.51.100.10",
+        "192.0.2.18",
+        "198.51.100.22",
+        "203.0.113.31",
+        "203.0.113.44"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.9,
+      "average_session_duration": 6571.38,
+      "failed_login_frequency": 0.0649,
+      "training_event_count": 77
+    },
+    "u011": {
+      "username": "quinn.davis",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 9.59,
+      "normal_hour_min": 8.0,
+      "normal_hour_max": 11.0,
+      "frequent_locations": [
+        "Amsterdam, NL"
+      ],
+      "frequent_devices": [
+        "Linux workstation"
+      ],
+      "common_devices": [
+        "Linux workstation"
+      ],
+      "known_locations": [
+        "Amsterdam, NL"
+      ],
+      "known_devices": [
+        "Linux workstation"
+      ],
+      "frequent_ips": [
+        "198.51.100.22",
+        "203.0.113.44",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.10"
+      ],
+      "common_ips": [
+        "198.51.100.22",
+        "203.0.113.44",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.10"
+      ],
+      "known_ips": [
+        "203.0.113.44",
+        "203.0.113.31",
+        "198.51.100.22",
+        "192.0.2.27",
+        "192.0.2.18",
+        "198.51.100.10"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.91,
+      "average_session_duration": 7463.54,
+      "failed_login_frequency": 0.0256,
+      "training_event_count": 78
+    },
+    "u012": {
+      "username": "skyler.jones",
+      "role": "unknown",
+      "department": "unknown",
+      "average_login_hour": 11.02,
+      "normal_hour_min": 10.0,
+      "normal_hour_max": 12.0,
+      "frequent_locations": [
+        "Vancouver, CA"
+      ],
+      "frequent_devices": [
+        "iPad"
+      ],
+      "common_devices": [
+        "iPad"
+      ],
+      "known_locations": [
+        "Vancouver, CA"
+      ],
+      "known_devices": [
+        "iPad"
+      ],
+      "frequent_ips": [
+        "203.0.113.31",
+        "198.51.100.10",
+        "192.0.2.18",
+        "198.51.100.22",
+        "192.0.2.27"
+      ],
+      "common_ips": [
+        "203.0.113.31",
+        "198.51.100.10",
+        "192.0.2.18",
+        "198.51.100.22",
+        "192.0.2.27"
+      ],
+      "known_ips": [
+        "198.51.100.10",
+        "203.0.113.44",
+        "203.0.113.31",
+        "192.0.2.18",
+        "192.0.2.27",
+        "198.51.100.22"
+      ],
+      "frequent_resources": [],
+      "common_resources": [],
+      "average_daily_login_count": 0.99,
+      "average_session_duration": 7130.14,
+      "failed_login_frequency": 0.0118,
+      "training_event_count": 85
+    }
+  }
+}

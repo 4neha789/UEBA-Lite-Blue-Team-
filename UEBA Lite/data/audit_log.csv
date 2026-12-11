@@ -1,0 +1,43 @@
+timestamp,session_id,actor,action,resource
+2026-11-14T05:10:46.543685+00:00,9fb2d1226f0c406096de4ac115127306,Local browser session (no authentication configured),page_view,Security overview
+2026-11-14T05:14:20.544255+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Security overview
+2026-11-14T05:14:42.016155+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Users
+2026-11-14T05:14:47.531661+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Behavior analytics
+2026-11-14T05:14:55.109520+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Analytics & trends
+2026-11-14T05:15:06.761049+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Authentication events
+2026-11-14T05:15:19.690604+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Geographic investigation
+2026-11-14T05:15:30.323668+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Reports
+2026-11-14T05:15:38.839112+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Audit logs
+2026-11-14T05:15:44.240341+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Settings
+2026-11-14T05:15:52.747772+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Anomaly alerts
+2026-11-14T05:15:58.324823+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,Anomalies & alerts
+2026-11-14T05:16:06.737833+00:00,fb9bb81b6d8b4ccc9bbb41504f5fc8ec,Local browser session (no authentication configured),page_view,User risk analysis
+2026-11-14T05:26:12.277735+00:00,c6a23df3b50a4141a18fda9294bd75ee,Local browser session (no authentication configured),page_view,Security overview
+2026-11-14T05:26:25.345699+00:00,32b8295a16e547458648a47a14543cbb,Local browser session (no authentication configured),page_view,Security overview
+2026-11-14T05:27:30.928701+00:00,c6a23df3b50a4141a18fda9294bd75ee,Local browser session (no authentication configured),page_view,Users
+2026-11-14T05:28:49.095052+00:00,c6a23df3b50a4141a18fda9294bd75ee,Local browser session (no authentication configured),page_view,Security overview
+2026-11-14T05:29:07.233300+00:00,c6a23df3b50a4141a18fda9294bd75ee,Local browser session (no authentication configured),page_view,Geographic investigation
+2026-11-14T05:29:33.408601+00:00,9070a9c411084649b56fadabac4202d4,Local browser session (no authentication configured),page_view,Security overview
+2026-11-14T05:40:28.145054+00:00,33265c11be104cfbb052ec7b9804a06a,Local browser session (no authentication configured),page_view,Security overview
+2026-11-14T05:42:49.408559+00:00,c4b57f75624247c5a641ca6fa5d40903,Local browser session (no authentication configured),page_view,Security overview
+2026-11-14T06:11:25.260831+00:00,aeccf8b005ad4a81be10249542c953bf,Local browser session (no authentication configured),page_view,UEBA Dashboard
+2026-11-14T06:11:36.662117+00:00,aeccf8b005ad4a81be10249542c953bf,Local browser session (no authentication configured),page_view,Risky users
+2026-11-14T06:11:43.343913+00:00,aeccf8b005ad4a81be10249542c953bf,Local browser session (no authentication configured),page_view,Anomaly investigation
+2026-11-14T06:11:48.979826+00:00,aeccf8b005ad4a81be10249542c953bf,Local browser session (no authentication configured),page_view,UEBA Dashboard
+2026-11-14T06:13:27.258029+00:00,aeccf8b005ad4a81be10249542c953bf,Local browser session (no authentication configured),page_view,Geographic investigation
+2026-11-14T06:14:07.122911+00:00,aeccf8b005ad4a81be10249542c953bf,Local browser session (no authentication configured),page_view,UEBA Dashboard
+2026-11-14T06:17:52.140505+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,UEBA Dashboard
+2026-11-14T06:18:47.672892+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,User risk analysis
+2026-11-14T06:18:57.953414+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,UEBA Dashboard
+2026-11-14T06:19:06.381409+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,Reports
+2026-11-14T06:19:14.910174+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,UEBA Dashboard
+2026-11-14T06:19:50.501028+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,Users
+2026-11-14T06:19:55.405874+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,UEBA Dashboard
+2026-11-14T06:20:29.484932+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,Settings
+2026-11-14T06:20:35.969150+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,UEBA Dashboard
+2026-11-14T06:38:56.276442+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,Anomalies & alerts
+2026-11-14T06:39:03.582466+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,Anomaly alerts
+2026-11-14T06:39:15.504073+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,UEBA Dashboard
+2026-11-14T06:45:27.675175+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,Geographic investigation
+2026-11-14T06:48:25.073550+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,Reports
+2026-11-14T06:48:47.623654+00:00,d76db8bd7104484380d28f3d4c35fd4a,Local browser session (no authentication configured),page_view,UEBA Dashboard
